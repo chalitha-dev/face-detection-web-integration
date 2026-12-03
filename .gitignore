@@ -1,0 +1,31 @@
+# Python virtual environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.ruff_cache/
+
+# Generated attendance logs, CSVs, and decoded photos
+logs/
+decoded_user_photos/
+recorded_sessions/
+*.jsonl
+*.csv
+
+# Environment & local overrides
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
